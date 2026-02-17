@@ -15,8 +15,9 @@ Variables in Nova are declared using the `have` keyword. You don't need to speci
 Variables in Nova can be updated throughout the script. You do not need to use the `have` keyword again when changing the values of existing variables.
 - Example:
 
-`have timer = 5
-timer = timer - 1 // The variable 'timer' is now 4`
+`have timer = 5`
+
+`timer = timer - 1 // The variable 'timer' is now 4`
 
 ---
 
