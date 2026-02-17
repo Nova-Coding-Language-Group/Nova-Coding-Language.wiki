@@ -25,6 +25,10 @@
 - [Event Handlers](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/GUI-&-Event-Handlers#event-handlers)
 - [Window Customization](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/GUI-&-Event-Handlers#window-customization)
 
+### Compiler & Interpreter
+- [Compiler](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Compiler-&-Interpreter#compiler)
+- [Interpreter](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Compiler-&-Interpreter#interpreter)
+
 ### VS Code Extension
 - [Installing](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/VS-Code-Extension#installing)
 - [Removing](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/VS-Code-Extension#removing)
