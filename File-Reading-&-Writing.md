@@ -12,3 +12,31 @@ Use the `write_file` function to write text to a file. If the file does not exis
 `write_file("fruits.txt" "apple,banana,cherry")`
 
 This example creates or overwrites a file named `fruits.txt` with the text `apple,banana,cherry`.
+
+# Reading
+To read the contents of a file, use the `read_file` function. The content is then returned as a string, which you can store in a variable for further use.
+
+**- Syntax:**
+
+`have variableName = read_file("filename.txt")`
+
+**- Example:**
+
+`have fileContents = read_file("fruits.txt"0`
+
+`put("File contents: " + fileContents)`
+
+# Practical Use
+File I/O (input / output, aka. writing / reading) is especially useful when combined with event handlers, such as button clicks, to log actions or save user data.
+
+**- Example:**
+
+`button("Log Click", 20, 110) {`
+
+`    clicked() {`
+
+`        write_file("click_log.txt", "Button clicked at " + current_time())`
+
+`    }`
+
+`}`
