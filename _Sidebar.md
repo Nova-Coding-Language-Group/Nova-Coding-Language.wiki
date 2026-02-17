@@ -10,6 +10,6 @@
 - [Comparison Operators](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Loops-&-Conditionals#comparion-operators)
 
 ### File Reading & Writing
-- Writing
-- Reading
-- Practical Use
+- [Writing](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/File-Reading-&-Writing#writing)
+- [Reading](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/File-Reading-&-Writing#reading)
+- [Practical Use](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/File-Reading-&-Writing#practical-use)
