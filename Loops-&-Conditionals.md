@@ -26,3 +26,36 @@ Instead of the traditional `if / else` found in other languages, Nova uses `when
 `    put("Sequence interrupted.")`
 
 `}`
+
+# Loops
+Loops in nova use `while`, it acts as a normal loop like in any other language, repeating a block of code as long as a specific condition remains true. This is useful for countdowns, processing lists, or waiting for specific states.
+
+**- Syntax:**
+
+`while (condition) {`
+
+`    // code to repeat`
+
+`}`
+
+**- Example**:
+
+`have timer = 5`
+
+`while (timer > 0) {`
+
+`    put("T-minus: " + timer)`
+
+`    timer = timer -1`
+
+`}`
+
+# Comparion Operators
+
+When writing conditions for `when` or `while`, you can use the following operators:
+
+- `==`: Equal to
+- `>`: Greater than
+- `<`: Less than
+- `>=`: Greater than or equal to
+- `<=`: Less than or equal to
