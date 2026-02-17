@@ -5,6 +5,6 @@
 - [Data Types](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Variables-&-Data-Types#data-types)
 
 ### Loops & Conditionals:
-[- Conditionals](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Loops-&-Conditionals#conditionals)
+- [Conditionals](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Loops-&-Conditionals#conditionals)
 - Loops
 - Comparison Operators
