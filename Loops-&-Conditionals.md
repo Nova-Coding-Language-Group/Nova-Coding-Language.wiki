@@ -1,0 +1,2 @@
+# Conditionals
+Instead of the traditional `if / else` found in other languages, Nova uses `when` to check a condition and `otherwise` to handle the alternative. These words are longer, so for ease of use, it is also valid to use `wn` for `when` and `ow` for `otherwise` instead of typing out the full length words.
