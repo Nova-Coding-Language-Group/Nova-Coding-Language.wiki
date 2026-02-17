@@ -6,4 +6,9 @@ Here is just a wiki of what the code does in its entirety, this wiki will be upd
 - [Variables](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Variables-&-Data-Types#variables)
 - [Data Types](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Variables-&-Data-Types#data-types)
 
+### Loops & Conditionals:
+- Conditionals
+- Loops
+- Comparison Operators
+
 <img width="300" height="300" alt="NovaLanguageIcon" src="https://github.com/user-attachments/assets/4baa13d3-14c2-4fec-bd5f-0e712e4b8038" />
