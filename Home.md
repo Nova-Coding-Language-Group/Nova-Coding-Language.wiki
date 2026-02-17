@@ -1,6 +1,6 @@
 # Welcome to the **Nova Coding Language** wiki!
 
-Here is just a wiki of what the code does in its entirety, this wiki will be updated as I add new features or change things. Each type of thing will have its own section, ex. Variables & Data Types.
+Here is just a wiki of what the code does in its entirety, this wiki will be updated as I add new features or change things. Each type of thing will have its own section, ex. Variables & Data Types. Each link _should_ take you to the spot, but it doesn't so if you click Comparison Operators as an example, it will take you to the top of the page, so you'll need to scroll down. The sidebar works though so use that if you don't want to scroll!
 
 ### Variables & Data Types:
 - [Variables](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Variables-&-Data-Types#variables)
