@@ -28,5 +28,6 @@ You can also customize the appearance of your windows.
 `icon()` Sets the icon for the application window. Icons must be .ico's for it to work, if not, Nova will revert to a default icon rather than using your one. Renaming the file from something like `Icon.png` to `Icon.ico` will NOT work, you must use a proper tool for this.
 - Example: `icon("App5/Icon.ico")`
 
+
 `popup()` Creates a standard popup alert box with a message for the user.
 - Example: `popup("This is an alert!")`
