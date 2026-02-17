@@ -6,4 +6,4 @@ Variables & Data Types:
 - [Variables](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Variables-&-Data-Types#variables)
 - [Data Types](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Variables-&-Data-Types#data-types)
 
-<img width="800" height="800" alt="NovaLanguageIcon" src="https://github.com/user-attachments/assets/4baa13d3-14c2-4fec-bd5f-0e712e4b8038" />
+<img width="300" height="300" alt="NovaLanguageIcon" src="https://github.com/user-attachments/assets/4baa13d3-14c2-4fec-bd5f-0e712e4b8038" />
