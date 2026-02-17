@@ -1,6 +1,6 @@
 # Nova Link Sidebar
 
-# Built-in Functions & Utilities
+### Built-in Functions & Utilities
 - [Time & Data](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Built‐in-Functions-&-Utilities#time--date)
 - [Console Management](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Built‐in-Functions-&-Utilities#console-management)
 - [Application Control](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Built‐in-Functions-&-Utilities#application-control)
