@@ -7,7 +7,7 @@ Here is just a wiki of what the code does in its entirety, this wiki will be upd
 - [Data Types](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Variables-&-Data-Types#data-types)
 
 ### Loops & Conditionals:
-- Conditionals
+[- Conditionals](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Loops-&-Conditionals#conditionals)
 - Loops
 - Comparison Operators
 
