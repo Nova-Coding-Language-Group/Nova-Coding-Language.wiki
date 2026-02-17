@@ -1,5 +1,7 @@
 # Welcome to the **Nova Coding Language** wiki!
 
+## This wiki is for the next update / version for Nova.
+
 ### Introduction
 
 Nova is a passion project I, KerbalMissile, made because I love creating my own tools and things rather than using someone else's. I wanted a programming language that's powerful yet simple, with that that's easy to read and write, as well as something that feels more natural to humans. While many languages rely heavily on existing compilers, Nova's long-term goal is to have its own dedicated compiler, making it a fully independent language. For now, it uses the default Windows C# compiler to get things running, but the goal is to build something self-contained. 
