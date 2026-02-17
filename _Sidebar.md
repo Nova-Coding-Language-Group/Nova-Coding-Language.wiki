@@ -1,5 +1,10 @@
 # Nova Link Sidebar
 
+# Built-in Functions & Utilities
+- Time & Data
+- Console Management
+- Application Control
+
 ### Variables & Data Types:
 - [Variables](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Variables-&-Data-Types#variables)
 - [Data Types](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Variables-&-Data-Types#data-types)
