@@ -6,5 +6,5 @@
 
 ### Loops & Conditionals:
 - [Conditionals](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Loops-&-Conditionals#conditionals)
-- Loops
+- [Loops](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Loops-&-Conditionals#loops)
 - Comparison Operators
