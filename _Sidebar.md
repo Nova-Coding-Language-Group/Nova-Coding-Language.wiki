@@ -26,6 +26,6 @@
 - [Window Customization](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/GUI-&-Event-Handlers#window-customization)
 
 ### VS Code Extension
-- Installing
-- Removing
-- Updating
+- [Installing](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/VS-Code-Extension#installing)
+- [Removing](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/VS-Code-Extension#removing)
+- [Updating](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/VS-Code-Extension#updating)
