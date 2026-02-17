@@ -8,7 +8,7 @@ Here is just a wiki of what the code does in its entirety, this wiki will be upd
 
 ### Loops & Conditionals:
 - [Conditionals](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Loops-&-Conditionals#conditionals)
-- Loops
-- Comparison Operators
+- [Loops](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Loops-&-Conditionals#loops)
+- [Comparison Operators](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Loops-&-Conditionals#comparion-operators)
 
 <img width="300" height="300" alt="NovaLanguageIcon" src="https://github.com/user-attachments/assets/4baa13d3-14c2-4fec-bd5f-0e712e4b8038" />
