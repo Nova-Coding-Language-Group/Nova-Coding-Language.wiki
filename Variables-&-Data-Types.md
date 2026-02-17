@@ -4,6 +4,7 @@ Variables in Nova are declared using the `have` keyword. You don't need to speci
 
 - Syntax: `have <variableName> = <value>`
 - Example: 
+
 `have appName = "Nova Showcase"`
 
 `have version = 1.2`
