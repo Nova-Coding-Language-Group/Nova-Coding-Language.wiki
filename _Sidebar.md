@@ -18,3 +18,9 @@
 - [Writing](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/File-Reading-&-Writing#writing)
 - [Reading](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/File-Reading-&-Writing#reading)
 - [Practical Use](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/File-Reading-&-Writing#practical-use)
+
+### GUI & Event Handlers
+- Creating a Window
+- GUI Elements
+- Event Handlers
+- Window Customization
