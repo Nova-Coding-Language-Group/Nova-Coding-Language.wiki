@@ -6,6 +6,6 @@ Nova provides a compiler that can turn Nova code into .dll's or .exe's, it does 
 Here is a picture of the compiler as it looks like in the repo.
 
 # Interpreter
-The interpreter just takes your code and performs it, I haven't tested how it does with UI's so please open up an issue if there is an issue. To use the interpreter, you should open a terminal with its path in the folder with your `nova_compiler.py` and your `.nova` files. Then, all you have to do is run this command, `python nova_compiler.py YOUR_NOVA_FILE_HERE.nova`, and it will run it, if you have a simple `put("Hello, World!")` then it should just display `Hello, World!`. For opening an issue with the interpreter, just send your .nova file and the error you're seeing.
+The interpreter just takes your code and performs it, I haven't tested how it does with UI's so please open up an issue if there is an issue. To use the interpreter, you should open a terminal with its path in the folder with your `nova_interpreter.py` and your `.nova` files. Then, all you have to do is run this command, `python nova_compiler.py YOUR_NOVA_FILE_HERE.nova`, and it will run it, if you have a simple `put("Hello, World!")` then it should just display `Hello, World!`. For opening an issue with the interpreter, just send your .nova file and the error you're seeing.
 
 If there are any issues with the two, open up an issue and I will take a look and see if I can fix it or if it has been fixed on my side already. Make sure to include the proper context like mentioned before
