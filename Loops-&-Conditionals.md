@@ -50,7 +50,7 @@ Loops in nova use `while`, it acts as a normal loop like in any other language, 
 
 `}`
 
-# Comparion Operators
+# Comparison Operators
 
 When writing conditions for `when` or `while`, you can use the following operators:
 
