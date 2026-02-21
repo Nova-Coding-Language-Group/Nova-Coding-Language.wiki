@@ -25,6 +25,9 @@
 - [Event Handlers](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/GUI-&-Event-Handlers#event-handlers)
 - [Window Customization](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/GUI-&-Event-Handlers#window-customization)
 
+### Inputs
+- [Inputs](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Inputs)
+
 ### Compiler & Interpreter
 - [Compiler](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Compiler-&-Interpreter#compiler)
 - [Interpreter](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Compiler-&-Interpreter#interpreter)
