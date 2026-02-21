@@ -1,6 +1,6 @@
 Nova adds the capability for inputs by doing a simple `ask()` line of code.
 
-The line of code can both be used in a GUI or a console, if in a UI it will automatically generate a section. If used in consoles it will simply just ask the question.
+The line of code can both be used in a GUI or a console, if used in consoles it will simply just ask the question. In a GUI it must be within a `button() { . . . }` and not outside, or else it will just ask in the console.
 
 **Console Example:**
 `have name = Ask(What's your name?"`)
