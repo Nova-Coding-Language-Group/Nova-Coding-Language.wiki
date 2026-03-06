@@ -37,3 +37,5 @@ You can also customize the appearance of your windows.
 
 `popup()` Creates a standard popup alert box with a message for the user.
 - Example: `popup("This is an alert!")`
+
+`label()` / `set_label()` do basically the same thing, they make labels and edit labels, `label()` just makes one, `set_label()` edits the made label.
