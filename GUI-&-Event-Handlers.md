@@ -21,6 +21,7 @@ Labels are used to display static text within a window.
 **Buttons**
 Buttons allow users to interact with your application.
 - Syntax: `button("Button Text", x, y) { . . . }`
+You can also use `on_button()` to detect when a button was clicked.
 
 # Window Customization
 You can also customize the appearance of your windows.
