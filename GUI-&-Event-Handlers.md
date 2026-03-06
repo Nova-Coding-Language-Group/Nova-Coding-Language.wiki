@@ -23,6 +23,11 @@ Buttons allow users to interact with your application.
 - Syntax: `button("Button Text", x, y) { . . . }`
 You can also use `on_button()` to detect when a button was clicked.
 
+**Button Grids**
+You can add a grid of buttons to shorten code, using the `button_grid` piece of code. Example:
+
+`button_grid(VARIABLE, VARIABLE, VARIABLE, Size, Size, "")`
+
 # Window Customization
 You can also customize the appearance of your windows.
 
