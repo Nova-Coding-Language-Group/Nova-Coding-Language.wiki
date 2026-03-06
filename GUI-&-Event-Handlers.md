@@ -1,7 +1,7 @@
 Nova features a built-in system for creating GUI's. Instead of just running in a console, you can create windows with labels, buttons, and interactive elements.
 
 # Creating a Window
-The `ui_window` block is the foundation of any Nova GUI app. It defines the title and dimensions of the window.
+The `ui_window` block is the foundation of any Nova GUI app. It defines the title and dimensions of the window. Although you MUST use, `use novaui` to make sure that the ui library is used. In Python, it is similar to doing, `import tkinter`
 
 **- Syntax:**
 
