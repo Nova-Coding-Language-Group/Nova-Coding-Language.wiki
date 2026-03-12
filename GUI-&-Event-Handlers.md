@@ -16,7 +16,7 @@ Inside the `ui_window` block, you can add various controls:
 
 **Labels**
 Labels are used to display static text within a window.
-- Syntax: `label("Text", x, y, width, height)`
+- Syntax: `label("Text", x, y, width, height)`. You can also use `set_label` to change a label, and also use `named_label` to refer to a label by a string.
 
 **Buttons**
 Buttons allow users to interact with your application.
