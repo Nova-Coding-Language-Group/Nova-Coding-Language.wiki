@@ -13,6 +13,10 @@ Use the `write_file` function to write text to a file. If the file does not exis
 
 This example creates or overwrites a file named `fruits.txt` with the text `apple,banana,cherry`.
 
+## Memory Writing
+
+To write to memory, it follows the same syntax, but instead of `write_file()` it becomes `mem_write()`
+
 # Reading
 To read the contents of a file, use the `read_file` function. The content is then returned as a string, which you can store in a variable for further use.
 
@@ -25,6 +29,10 @@ To read the contents of a file, use the `read_file` function. The content is the
 `have fileContents = read_file("fruits.txt"0`
 
 `put("File contents: " + fileContents)`
+
+## Memory Reading
+
+To read what you wrote memory, it follows the same syntax, but instead of `read_file()` it becomes `mem_read()`
 
 # Practical Use
 File I/O (input / output, aka. writing / reading) is especially useful when combined with event handlers, such as button clicks, to log actions or save user data.
