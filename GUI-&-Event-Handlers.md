@@ -31,6 +31,17 @@ You can add a grid of buttons to shorten code, using the `button_grid` piece of 
 
 `button_grid(VARIABLE, VARIABLE, VARIABLE, Size, Size, "")`
 
+**Text Boxes**
+You can add text boxes to add inputs without using buttons using the `txtbox() {}` line. Example:
+
+```
+ui_window("Test", y size, x size) {
+    txtbox("Input your name", "userName", y coords, x coords, width) {
+        label("You entered: " + userName)
+    }
+}
+```
+
 # Window Customization
 You can also customize the appearance of your windows.
 
@@ -53,4 +64,4 @@ colors(Nova) {
 }
 ```
 
-You can also use `txt`, `bg`, and `accent` without any preset.
+You can also use `txt`, `bg`, and `accent` without any preset. You can also add colours into the actual `ui_window` line of code at the end of the size and anything else, you just add hex codes and it goes in this order: `main, accent, text`. Note you can currently only use hex codes for customization.
