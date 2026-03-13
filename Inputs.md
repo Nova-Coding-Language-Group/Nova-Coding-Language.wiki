@@ -3,7 +3,7 @@ Nova adds the capability for inputs by doing a simple `ask()` line of code.
 The line of code can both be used in a GUI or a console, if used in consoles it will simply just ask the question. In a GUI it must be within a `button() { . . . }` and not outside, or else it will just ask in the console.
 
 **Console Example:**
-`have name = Ask(What's your name?"`)
+`have name = ask(What's your name?"`)
 
 `put("Hello, " + name + "!")`
 
@@ -15,7 +15,7 @@ The line of code can both be used in a GUI or a console, if used in consoles it 
 
 `        clicked() {`
 
-`            have name = Ask("Enter your name:")`
+`            have name = ask("Enter your name:")`
 
 `            ui_message("Nice to meet you, " + name + "!")`
 
