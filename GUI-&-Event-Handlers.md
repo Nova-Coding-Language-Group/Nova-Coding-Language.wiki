@@ -11,6 +11,9 @@ The `ui_window` block is the foundation of any Nova GUI app. It defines the titl
 
 `}`
 
+`popup()` Creates a standard popup alert box with a message for the user.
+- Example: `popup("This is an alert!")`
+
 # GUI Elements
 Inside the `ui_window` block, you can add various controls:
 
@@ -34,8 +37,20 @@ You can also customize the appearance of your windows.
 `icon()` Sets the icon for the application window. Icons must be .ico's for it to work, if not, Nova will revert to a default icon rather than using your one. Renaming the file from something like `Icon.png` to `Icon.ico` will NOT work, you must use a proper tool for this.
 - Example: `icon("App5/Icon.ico")`
 
+The `colors() {}` line can be used to edit the colours of a window (`colours() {}` is also valid). There are three presets for you to try out, Nova (Black + Purple), Dark, and Light. Example using preset:
 
-`popup()` Creates a standard popup alert box with a message for the user.
-- Example: `popup("This is an alert!")`
+```
+colors(Nova) {}
+```
 
-`label()` / `set_label()` do basically the same thing, they make labels and edit labels, `label()` just makes one, `set_label()` edits the made label.
+You can also overwrite the preset colours by doing:
+
+```
+colors(Nova) {
+    txt = HEX CODE HERE
+    bg = HEX CODE HERE
+    accent = HEX CODE HERE
+}
+```
+
+You can also use `txt`, `bg`, and `accent` without any preset.
