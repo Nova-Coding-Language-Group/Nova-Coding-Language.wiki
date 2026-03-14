@@ -5,6 +5,10 @@
 - [Console Management](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Built‐in-Functions-&-Utilities#console-management)
 - [Application Control](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Built‐in-Functions-&-Utilities#application-control)
 
+### Math & Numbers
+- [Math](https://github.com/Nova-Coding-Language-Group/Nova-Coding-Language/wiki/Math-&-Numbers#math)
+- [Numbers](https://github.com/Nova-Coding-Language-Group/Nova-Coding-Language/wiki/Math-&-Numbers#numbers)
+
 ### Variables & Data Types:
 - [Variables](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Variables-&-Data-Types#variables)
 - [Data Types](https://github.com/KerbalMissile/Nova-Coding-Language/wiki/Variables-&-Data-Types#data-types)
