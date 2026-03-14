@@ -28,11 +28,11 @@ Instead of the traditional `if / else` found in other languages, Nova uses `when
 `}`
 
 # Loops
-Loops in nova use `while`, it acts as a normal loop like in any other language, repeating a block of code as long as a specific condition remains true. This is useful for countdowns, processing lists, or waiting for specific states.
+Loops in nova use `while`, it acts as a normal loop like in any other language, repeating a block of code as long as a specific condition remains true. This is useful for countdowns, processing lists, or waiting for specific states. You can add a delay into your loops to prevent instant looping, if you are doing something with PC Stats this is NEEDED, or else your app will crash or the terminal will crash.
 
 **- Syntax:**
 
-`while (condition) {`
+`while (condition, delay between loops in ms) {`
 
 `    // code to repeat`
 
@@ -42,7 +42,7 @@ Loops in nova use `while`, it acts as a normal loop like in any other language, 
 
 `have timer = 5`
 
-`while (timer > 0) {`
+`while (timer > 0, 1000) {`
 
 `    put("T-minus: " + timer)`
 
